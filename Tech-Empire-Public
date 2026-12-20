@@ -22,7 +22,7 @@
 
 这个开关只管看不看得见，不影响任何经营计算：订单照常接取，排产照常推进，通车判定照常通过，合同该走的线路一米都不会少。地图按钮变灰表示该层已隐藏，不会再出现明明关了却还挂着一条线的错觉。
 
-想专心看海运就把陆路关掉，想研究国内网络就把空运关掉，地图终于是能分区观察的了。
+如果某一层被关着就去画这种线路，游戏会自动把该图层打开，不会出现画完什么都看不见的情况。
 
 # 二、城市库再添两百座，全球六百五十座
 
@@ -59,7 +59,7 @@
 # 下载与安装
 
 本次安装包大小为 78.49 MiB，包名为 com.youhuworks.techempire，版本号为 6.0.1002，versionCode 为 44。
-安装包 SHA-256：c516073c37bfc4e83e90437bae421d134b30b42bccfcd487ce4c504455c03eef
+安装包 SHA-256：e8f5d4b18de7b3e0dcf611b65823958f0fd30559f630b75fa6299acac0a277ac
 
 主地址：https://github.com/YouhuWorks/Tech-Empire/releases/latest/download/TechEmpire.apk
 加速地址：https://gh-proxy.com/https://github.com/YouhuWorks/Tech-Empire/releases/latest/download/TechEmpire.apk
