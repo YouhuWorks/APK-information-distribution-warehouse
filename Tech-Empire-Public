@@ -2,14 +2,14 @@
 
 从一间小工作室，到改变世界的公司。
 
-【当前版本】v4.6.1000 基建与研发版
-【构建序号】41
+【当前版本】v6.0.1000 基建与研发版
+【构建序号】42
 【出品】虎星创制作组 · YouhuWorks
 【公告更新】2026年12月20日
 
 # 更新说明
 
-游戏版本更新为4.6.1000，现已开放下载。
+游戏版本更新为6.0.1000，现已开放下载。
 本次更新地址：https://gh-proxy.com/https://github.com/YouhuWorks/Tech-Empire/releases/latest/download/TechEmpire.apk
 
 这一版主要收拾地图上的老毛病，同时补了三件一直想要的东西：能自己投的民生工程、能炒的股票，还有一条从头走到尾的产品研发流水线。旧存档可以直接载入，不需要重开。
@@ -68,7 +68,9 @@
 
 # 九、关于版本号
 
-这一版的编号按要求写成 4.6.1000，跟在 6.0.000 之后看着像是往回退，实际内容比上一版多。为了让后续更新提示不被编号顺序绊住，从这一版起判定新版本改为看安装包序号，与版本号写法无关：下一版只要序号比 41 大，就会正常弹出更新提示。
+本版编号为 6.0.1000，落在 6.0.000 之后，属于同一条主版本线上的一次内容增量。仍停在 6.0.000 的玩家下次启动会正常收到更新提示，点进去就能下载。
+
+为了让后续更新提示不被编号写法绊住，从这一版起判定新版本改为看安装包序号，与版本号写法无关：只要下一版的序号大于 42，就会正常弹出更新提示。
 
 反馈渠道：QQ 群 262011664，邮箱 3885026059@qq.com。遇到问题请附上机型与截图，我们会尽快处理。
 
@@ -76,8 +78,8 @@
 
 # 下载与安装
 
-本次安装包大小为 78.49 MiB，包名为 com.youhuworks.techempire，版本号为 4.6.1000，versionCode 为 41。
-安装包 SHA-256：d3aa0d459f17f179ea8d556a2605e0d4cc0ae2148a2aa5279208181e2b9b245a
+本次安装包大小为 78.49 MiB，包名为 com.youhuworks.techempire，版本号为 6.0.1000，versionCode 为 42。
+安装包 SHA-256：d61bf9f991ae1a2a7fe668caafd9ea63ee2466119ffef02df3fbcfa69240dc27
 
 主地址：https://github.com/YouhuWorks/Tech-Empire/releases/latest/download/TechEmpire.apk
 加速地址：https://gh-proxy.com/https://github.com/YouhuWorks/Tech-Empire/releases/latest/download/TechEmpire.apk
