@@ -2,6 +2,7 @@
 活动名称：测试活动一
 角标：测试
 素材图片：https://youhuworks.github.io/APK-information-distribution-warehouse/activity-test.png
+备用图片：https://aka.doubaocdn.com/s/goqQFLChVA
 图片比例：16:9
 显示方式：铺满
 是否渐变：是
