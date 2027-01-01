@@ -1,0 +1,40 @@
+name: Import activity image
+on:
+  push:
+    paths:
+      - '.github/activity-asset-source.txt'
+      - '.github/workflows/import-activity-asset.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download PNG
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="$(tr -d '\r\n' < .github/activity-asset-source.txt)"
+          curl -fL --retry 3 --max-time 60 "$url" -o activity-test.png
+          python3 - <<'PY'
+          from pathlib import Path
+          data=Path('activity-test.png').read_bytes()
+          assert data[:8] == b'\x89PNG\r\n\x1a\n', 'Source is not a PNG file'
+          print(f'PNG verified: {len(data)} bytes')
+          PY
+      - name: Commit image
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add activity-test.png
+          if git diff --cached --quiet; then
+            echo "Image unchanged"
+            exit 0
+          fi
+          git commit -m "Add activity test image"
+          git push
