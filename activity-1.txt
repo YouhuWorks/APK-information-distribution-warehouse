@@ -4,9 +4,9 @@
 素材图片：https://youhuworks.github.io/APK-information-distribution-warehouse/activity-test.png?v=20270101-research
 备用图片：https://aka.doubaocdn.com/s/qW5tSFPrWk
 图片比例：16:9
-显示方式：铺满
+显示方式：完整
 是否渐变：否
-图文布局：图上铺开
+图文布局：上图下文
 正文：
 尊敬的各位用户：大家好！
 感谢您自「科技帝国」系列发布以来对我们的支持与厚爱！
