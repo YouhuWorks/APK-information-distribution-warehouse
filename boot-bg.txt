@@ -1,0 +1,11 @@
+# 科技帝国 · 加载背景图配置
+# 每行写一个图片直链，游戏启动时按顺序读取并轮换展示，最多前 4 行生效。
+# 以 # 开头的行是注释，不会被当作图片。
+# 想换图：把图片上传到本仓库（建议 bg/ 目录），再把对应行改成它的地址，例如
+#   https://youhuworks.github.io/APK-information-distribution-warehouse/bg/你的文件名.jpg
+# 可用格式：jpg / png / webp。地址必须是能直接打开图片的直链。
+
+https://aka.doubaocdn.com/s/F6WoH1iIZ0
+https://aka.doubaocdn.com/s/rMa7PCAUgq
+https://aka.doubaocdn.com/s/sVtPiRNK8T
+https://aka.doubaocdn.com/s/0PHdlicOfV
